@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>云茗慧链 - AI 守护每一片茶叶的新鲜</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#bfcaba",
+                        "inverse-primary": "#88d982",
+                        "on-secondary-container": "#003567",
+                        "on-primary-container": "#cbffc2",
+                        "surface-container": "#f0eded",
+                        "on-secondary": "#ffffff",
+                        "background": "#fbf9f8",
+                        "surface": "#fbf9f8",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#005312",
+                        "tertiary-fixed-dim": "#e7bdb1",
+                        "surface-container-high": "#eae8e7",
+                        "surface-container-low": "#f5f3f3",
+                        "primary-fixed-dim": "#88d982",
+                        "secondary-container": "#54a0fe",
+                        "on-secondary-fixed": "#001c3a",
+                        "primary-container": "#2e7d32",
+                        "on-primary-fixed": "#002204",
+                        "on-tertiary-fixed-variant": "#5d4037",
+                        "surface-bright": "#fbf9f8",
+                        "surface-variant": "#e4e2e1",
+                        "inverse-on-surface": "#f2f0f0",
+                        "on-surface-variant": "#40493d",
+                        "primary": "#0d631b",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dcd9d9",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#a5c8ff",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-background": "#1b1c1c",
+                        "inverse-surface": "#303030",
+                        "tertiary-container": "#87665c",
+                        "primary-fixed": "#a3f69c",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#d4e3ff",
+                        "secondary": "#005faf",
+                        "on-tertiary-container": "#ffede9",
+                        "tertiary": "#6d4e45",
+                        "on-surface": "#1b1c1c",
+                        "on-tertiary-fixed": "#2c160e",
+                        "outline": "#707a6c",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#004786",
+                        "surface-tint": "#1b6d24"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm dark:shadow-none transition-all duration-300">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<!-- Brand -->
+<div class="flex items-center gap-2 cursor-pointer hover:scale-95 duration-150 ease-in-out">
+<span class="text-2xl font-bold tracking-tighter text-green-900 dark:text-green-100 font-headline">云茗慧链</span>
+</div>
+<!-- Navigation Links -->
+<div class="hidden md:flex items-center space-x-1">
+<a class="px-4 py-2 text-sm font-semibold tracking-wide font-headline text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md" href="#core-tech">核心技术</a>
+<a class="px-4 py-2 text-sm font-semibold tracking-wide font-headline text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md" href="#pilot">试点案例</a>
+<a class="px-4 py-2 text-sm font-semibold tracking-wide font-headline text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md" href="#value">业务价值</a>
+<a class="px-4 py-2 text-sm font-semibold tracking-wide font-headline text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md" href="#about">关于我们</a>
+<a class="px-4 py-2 text-sm font-semibold tracking-wide font-headline text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md" href="#contact">联系我们</a>
+</div>
+<!-- Actions -->
+<div class="hidden md:flex items-center gap-4">
+<button class="px-4 py-2 text-sm font-semibold font-headline text-primary border border-outline-variant/20 rounded-md hover:bg-surface-container-low transition-colors">合作伙伴登录</button>
+<button class="px-6 py-2 text-sm font-semibold font-headline text-on-primary bg-gradient-to-r from-primary to-primary-container rounded-md shadow-lg shadow-primary/20 hover:scale-95 duration-150 ease-in-out">立即咨询</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center bg-surface overflow-hidden pt-12 pb-24">
+<div class="absolute inset-0 z-0">
+<img alt="Tea Mountain Background" class="w-full h-full object-cover opacity-60" data-alt="Breathtaking aerial view of misty rolling green tea terraces at dawn, soft golden morning light illuminating the verdant rows, ethereal fog drifting through the valleys, subtle digital glowing data streams overlaid suggesting technology meeting nature, high contrast, cinematic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9zoWAGOVLHU9Q0CmZFwk_fDYWfipZIM97KCBcLD7qKjUBtjLZOJ4spBhcQp1C89QpjPhax38c5mMWXqzfYkNwG-tEPUAIBe3Oy75wUfRGcDABgpnGhqCStgpiE-yU7w5sMRPNamf428Dyr4ptiktkf8bUa6d8ftF33dPj4WPREqwNqX84H61trzIzJ7LC5WCQHUWbIys3Ps2wavOGXuEsYF90j1BoQhEdAgsiImrYOHUYnB4yD6XOTF4ceqcOBuq7poITk1Lq8_A"/>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/80 via-surface/40 to-surface"></div>
+</div>
+<div class="max-w-7xl mx-auto px-8 relative z-10 w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary-fixed/50 border border-outline-variant/20 backdrop-blur-md">
+<span class="material-symbols-outlined text-secondary text-sm">auto_awesome</span>
+<span class="text-xs font-semibold text-on-secondary-fixed tracking-wide uppercase font-label">The Digital Tea Master</span>
+</div>
+<h1 class="font-headline text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.1] text-on-surface tracking-tight">
+                        AI 守护每一片茶叶的 <br/>
+<span class="bg-gradient-to-r from-primary to-secondary text-gradient">新鲜与纯粹</span>
+</h1>
+<p class="font-body text-lg text-on-surface-variant max-w-xl leading-relaxed">
+                        融合古法茶道智慧与前沿生物传感技术，重塑茶产业物流标准。以非对称的禅意设计，驾驭高精度数据，让每一片绿叶在云端呼吸。
+                    </p>
+<div class="flex flex-wrap items-center gap-4 pt-4">
+<button class="px-8 py-4 text-base font-semibold font-headline text-on-primary bg-gradient-to-r from-primary to-primary-container rounded-lg shadow-[0px_12px_32px_rgba(13,99,27,0.2)] hover:scale-95 duration-150 ease-in-out transition-transform">
+                            开启智能守护
+                        </button>
+<button class="px-8 py-4 text-base font-semibold font-headline text-primary border border-outline-variant/20 rounded-lg hover:bg-surface-container-low transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+                            观看演示
+                        </button>
+</div>
+</div>
+<!-- Glassmorphism Hero Card -->
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden border border-outline-variant/20 shadow-[0px_24px_48px_rgba(27,28,28,0.08)] bg-surface/20 backdrop-blur-[24px]">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5"></div>
+<div class="relative h-full p-8 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<p class="text-xs font-semibold text-on-surface-variant font-label uppercase">实时监测状态</p>
+<h3 class="text-xl font-bold text-on-surface font-headline">龙井核心产区</h3>
+</div>
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold font-label flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                                正常流转
+                            </span>
+</div>
+<div class="grid grid-cols-2 gap-4 mt-8">
+<div class="p-4 rounded-xl bg-surface-container-lowest/50 border border-outline-variant/10">
+<p class="text-xs text-on-surface-variant mb-1">环境温度</p>
+<p class="text-2xl font-bold text-primary font-headline">4.2°C</p>
+<div class="mt-2 h-1 w-full bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full bg-primary w-3/4"></div>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest/50 border border-outline-variant/10">
+<p class="text-xs text-on-surface-variant mb-1">湿度控制</p>
+<p class="text-2xl font-bold text-secondary font-headline">65%</p>
+<div class="mt-2 h-1 w-full bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-2/3"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Industry Pain Points -->
+<section class="py-32 bg-surface-container-low" id="pain-points">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-16">
+<h2 class="text-3xl md:text-4xl font-bold font-headline text-on-surface mb-4">产业破局点</h2>
+<p class="text-on-surface-variant font-body max-w-2xl">传统茶物流面临的三大核心痛点，是我们致力改变的起点。</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="p-8 rounded-2xl bg-surface border border-outline-variant/20 hover:bg-surface-container-lowest transition-colors group">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary">trending_down</span>
+</div>
+<h3 class="text-xl font-semibold text-on-surface font-headline mb-3">高损耗率</h3>
+<div class="flex items-baseline gap-2 mb-4">
+<span class="text-4xl font-bold font-headline text-tertiary">15%+</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                            传统物流过程中，由于缺乏精准温湿度控制，导致名优茶在途损耗居高不下，直接影响经济效益。
+                        </p>
+</div>
+<!-- Card 2 -->
+<div class="p-8 rounded-2xl bg-surface border border-outline-variant/20 hover:bg-surface-container-lowest transition-colors group mt-0 md:mt-8">
+<div class="w-12 h-12 rounded-full bg-error-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-error">rule</span>
+</div>
+<h3 class="text-xl font-semibold text-on-surface font-headline mb-3">标准缺失</h3>
+<div class="flex items-baseline gap-2 mb-4">
+<span class="text-4xl font-bold font-headline text-error">78%</span>
+<span class="text-sm text-on-surface-variant">客户反馈</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                            物流环节黑盒化，缺乏统一的鲜叶保护标准，导致品质波动大，品牌方难以建立稳定的产品口碑。
+                        </p>
+</div>
+<!-- Card 3 -->
+<div class="p-8 rounded-2xl bg-surface border border-outline-variant/20 hover:bg-surface-container-lowest transition-colors group mt-0 md:mt-16">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary">analytics</span>
+</div>
+<h3 class="text-xl font-semibold text-on-surface font-headline mb-3">评价断层</h3>
+<div class="flex items-baseline gap-2 mb-4">
+<span class="text-4xl font-bold font-headline text-secondary">45%</span>
+<span class="text-sm text-on-surface-variant">复购流失</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                            缺乏科学的终端品质评价体系，消费者体验与源头品质脱节，难以形成良性的市场反馈闭环。
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Solutions -->
+<section class="py-32 bg-surface" id="core-tech">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-20 text-center">
+<span class="text-primary font-semibold tracking-wider uppercase text-sm mb-2 block font-label">核心技术</span>
+<h2 class="text-3xl md:text-5xl font-bold font-headline text-on-surface">四维一体解决方案</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Bio-Sensing -->
+<div class="p-8 rounded-2xl bg-surface-container-highest flex flex-col justify-between min-h-[320px] relative overflow-hidden group border border-transparent hover:border-outline-variant/20 transition-all">
+<div class="absolute right-0 top-0 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">science</span>
+</div>
+<div>
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">sensors</span>
+</div>
+<h3 class="text-xl font-semibold text-on-surface font-headline mb-4">生物传感</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                                纳米级传感器实时捕捉茶叶挥发性成分，精准构建鲜度数字指纹，防微杜渐。
+                            </p>
+</div>
+</div>
+<!-- AI Regulation -->
+<div class="p-8 rounded-2xl bg-surface-container-highest flex flex-col justify-between min-h-[320px] relative overflow-hidden group border border-transparent hover:border-outline-variant/20 transition-all">
+<div class="absolute right-0 top-0 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">psychology</span>
+</div>
+<div>
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary">memory</span>
+</div>
+<h3 class="text-xl font-semibold text-on-surface font-headline mb-4">AI动态调控</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                                基于深度学习的算法模型，自适应调整仓储微环境，让每片茶叶处于最佳休眠态。
+                            </p>
+</div>
+</div>
+<!-- Modular Hardware -->
+<div class="p-8 rounded-2xl bg-surface-container-highest flex flex-col justify-between min-h-[320px] relative overflow-hidden group border border-transparent hover:border-outline-variant/20 transition-all">
+<div class="absolute right-0 top-0 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">view_in_ar</span>
+</div>
+<div>
+<div class="w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary">inventory_2</span>
+</div>
+<h3 class="text-xl font-semibold text-on-surface font-headline mb-4">模块化硬件</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                                柔性适配多种运输载具，从冷链车到航空箱，即插即用，构建全链路保鲜网络。
+                            </p>
+</div>
+</div>
+<!-- Scientific Evaluation -->
+<div class="p-8 rounded-2xl bg-surface-container-highest flex flex-col justify-between min-h-[320px] relative overflow-hidden group border border-transparent hover:border-outline-variant/20 transition-all">
+<div class="absolute right-0 top-0 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">biotech</span>
+</div>
+<div>
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">analytics</span>
+</div>
+<h3 class="text-xl font-semibold text-on-surface font-headline mb-4">科学评价</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                                建立客观可量化的茶叶品质评价体系，打破主观壁垒，用数据定义高端品质。
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-zinc-200/20 dark:border-zinc-800/20 bg-zinc-50 dark:bg-zinc-950 transition-colors via-surface-container-low">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 py-16">
+<!-- Brand -->
+<div class="col-span-1 md:col-span-2">
+<h3 class="font-manrope font-bold text-lg text-zinc-900 dark:text-zinc-100 mb-4">云茗慧链</h3>
+<p class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-400 max-w-sm">
+                    AI Tea Logistics. 融通古今，链接鲜活。致力于用前沿科技守护传统茶产业的每一分价值。
+                </p>
+</div>
+<!-- Links -->
+<div class="flex flex-col gap-3">
+<span class="font-inter text-xs font-semibold text-zinc-900 dark:text-zinc-100 uppercase tracking-wider mb-2">法律与合规</span>
+<a class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform w-fit" href="#">隐私政策</a>
+<a class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform w-fit" href="#">服务条款</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="font-inter text-xs font-semibold text-zinc-900 dark:text-zinc-100 uppercase tracking-wider mb-2">资源与支持</span>
+<a class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform w-fit" href="#">加入我们</a>
+<a class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform w-fit" href="#">技术文档</a>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 pb-8 pt-4 border-t border-zinc-200/10 dark:border-zinc-800/10 flex justify-between items-center">
+<p class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-500">© 2024 云茗慧链 AI Tea Logistics. All Rights Reserved.</p>
+<button aria-label="Scroll to top" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-sm text-zinc-600">arrow_upward</span>
+</button>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>业务价值 - 云茗慧链</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#bfcaba",
+                        "inverse-primary": "#88d982",
+                        "on-secondary-container": "#003567",
+                        "on-primary-container": "#cbffc2",
+                        "surface-container": "#f0eded",
+                        "on-secondary": "#ffffff",
+                        "background": "#fbf9f8",
+                        "surface": "#fbf9f8",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#005312",
+                        "tertiary-fixed-dim": "#e7bdb1",
+                        "surface-container-high": "#eae8e7",
+                        "surface-container-low": "#f5f3f3",
+                        "primary-fixed-dim": "#88d982",
+                        "secondary-container": "#54a0fe",
+                        "on-secondary-fixed": "#001c3a",
+                        "primary-container": "#2e7d32",
+                        "on-primary-fixed": "#002204",
+                        "on-tertiary-fixed-variant": "#5d4037",
+                        "surface-bright": "#fbf9f8",
+                        "surface-variant": "#e4e2e1",
+                        "inverse-on-surface": "#f2f0f0",
+                        "on-surface-variant": "#40493d",
+                        "primary": "#0d631b",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dcd9d9",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#a5c8ff",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-background": "#1b1c1c",
+                        "inverse-surface": "#303030",
+                        "tertiary-container": "#87665c",
+                        "primary-fixed": "#a3f69c",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#d4e3ff",
+                        "secondary": "#005faf",
+                        "on-tertiary-container": "#ffede9",
+                        "tertiary": "#6d4e45",
+                        "on-surface": "#1b1c1c",
+                        "on-tertiary-fixed": "#2c160e",
+                        "outline": "#707a6c",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#004786",
+                        "surface-tint": "#1b6d24"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "Noto Sans SC", "sans-serif"],
+                        "body": ["Inter", "Noto Sans SC", "sans-serif"],
+                        "label": ["Inter", "Noto Sans SC", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', 'Noto Sans SC', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Manrope', 'Noto Sans SC', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-card {
+            background: rgba(251, 249, 248, 0.2);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm dark:shadow-none fixed top-0 w-full z-50 transition-colors duration-300 no-border background-color-shift">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-bold tracking-tighter text-green-900 dark:text-green-100 font-headline" href="#">云茗慧链</a>
+<div class="hidden md:flex gap-8">
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md px-3 py-2 font-manrope text-sm font-semibold tracking-wide flex items-center" href="#">核心技术</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md px-3 py-2 font-manrope text-sm font-semibold tracking-wide flex items-center" href="#">试点案例</a>
+<a class="text-green-700 dark:text-green-400 font-bold border-b-2 border-green-700 dark:border-green-400 pb-1 px-3 py-2 font-manrope text-sm tracking-wide flex items-center hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all scale-95 duration-150 ease-in-out" href="#">业务价值</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md px-3 py-2 font-manrope text-sm font-semibold tracking-wide flex items-center" href="#">关于我们</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md px-3 py-2 font-manrope text-sm font-semibold tracking-wide flex items-center" href="#">联系我们</a>
+</div>
+</div>
+<div class="hidden md:flex items-center gap-4">
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors font-manrope text-sm font-semibold tracking-wide" href="#">合作伙伴登录</a>
+<a class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-lg font-manrope text-sm font-semibold tracking-wide hover:shadow-lg transition-all" href="#">立即咨询</a>
+</div>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-28 pb-20 px-4 md:px-8 max-w-7xl mx-auto w-full">
+<!-- Hero Section -->
+<section class="mb-24 relative overflow-hidden rounded-3xl bg-surface-container-lowest shadow-[0px_12px_32px_rgba(27,28,28,0.06)] flex flex-col md:flex-row items-center justify-between group">
+<div class="p-10 md:p-16 md:w-1/2 relative z-10">
+<h1 class="text-4xl md:text-5xl font-headline font-bold text-on-surface mb-6 leading-tight">
+                    数据驱动 <br/>
+<span class="text-primary">重塑茶产业价值链</span>
+</h1>
+<p class="text-body text-on-surface-variant text-lg mb-8 max-w-md">
+                    云茗慧链通过AI与区块链技术，为茶企、物流服务商提供端到端的质量追溯与效率提升方案，创造可量化的商业回报与社会价值。
+                </p>
+<div class="flex gap-4">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-3 rounded-lg font-label font-semibold shadow-md hover:shadow-lg transition-shadow">
+                        计算您的ROI
+                    </button>
+<button class="border border-outline-variant/20 text-on-surface px-8 py-3 rounded-lg font-label font-semibold hover:bg-surface-container-low transition-colors">
+                        下载白皮书
+                    </button>
+</div>
+</div>
+<div class="md:w-1/2 h-64 md:h-full min-h-[400px] relative">
+<div class="absolute inset-0 bg-gradient-to-l from-transparent to-surface-container-lowest z-10 hidden md:block"></div>
+<img alt="Tea leaves" class="w-full h-full object-cover rounded-r-3xl md:rounded-r-3xl md:rounded-l-none rounded-t-none" data-alt="Macro view of fresh green tea leaves with intricate veins, soft natural light, highlighting the organic texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0pYL7UPejbah8_UwMjXAa-a8t6LadqMPP3Q-5oXV_gwDprshVw9M-50jYJe4aPgILVAOoika5KNcU6wZErrI2uTcY1_IlXogK4RfOsyvHALo028Kvwnp5rrEYF17tTTNcmQnqiZ2OvZ6nul0H-sXUXEQqufI8cClKZSzsaR6GRdQxbUeYUjiCuAoVmxYlyyQXXN9J-OJOUqlMtLfiqJrmwSIg3rSw4dRiwmqZ9Et4XncEsMIfzXXLvl-S7Bv-zIHgpNi6ASCYqy4"/>
+</div>
+</section>
+<!-- Value Segments Grid -->
+<section class="mb-32">
+<h2 class="text-3xl font-headline font-bold text-on-surface mb-12 text-center">核心价值体现</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Segment 1: Tea Enterprises -->
+<div class="bg-surface-container-low rounded-xl p-8 hover:bg-surface-container-lowest hover:shadow-[0px_12px_32px_rgba(27,28,28,0.06)] transition-all duration-300 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" data-weight="fill">spa</span>
+<h3 class="text-xl font-headline font-semibold text-on-surface mb-4">茶企收益</h3>
+<ul class="space-y-6 mt-6 relative z-10">
+<li class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-sm">trending_down</span>
+<span class="text-label text-on-surface-variant font-medium">降低损耗成本</span>
+</div>
+<span class="text-3xl font-headline font-bold text-on-surface">15-20%</span>
+</li>
+<li class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-sm">verified</span>
+<span class="text-label text-on-surface-variant font-medium">品质一致性提升</span>
+</div>
+<span class="text-3xl font-headline font-bold text-on-surface">95%+</span>
+</li>
+<li class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-tertiary text-sm">attach_money</span>
+<span class="text-label text-on-surface-variant font-medium">品牌溢价空间</span>
+</div>
+<span class="text-3xl font-headline font-bold text-on-surface">10-15%</span>
+</li>
+</ul>
+</div>
+<!-- Segment 2: Logistics -->
+<div class="bg-surface-container-highest rounded-xl p-8 hover:bg-surface-container-lowest hover:shadow-[0px_12px_32px_rgba(27,28,28,0.06)] transition-all duration-300 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<span class="material-symbols-outlined text-4xl text-secondary mb-6 block" data-weight="fill">local_shipping</span>
+<h3 class="text-xl font-headline font-semibold text-on-surface mb-4">物流增值</h3>
+<ul class="space-y-6 mt-6 relative z-10">
+<li class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-sm">add_circle</span>
+<span class="text-label text-on-surface-variant font-medium">增值服务收入增长</span>
+</div>
+<span class="text-3xl font-headline font-bold text-on-surface">20%+</span>
+</li>
+<li class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-sm">speed</span>
+<span class="text-label text-on-surface-variant font-medium">异常处理效率提升</span>
+</div>
+<span class="text-3xl font-headline font-bold text-on-surface">60%</span>
+</li>
+<li class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-tertiary text-sm">military_tech</span>
+<span class="text-label text-on-surface-variant font-medium">打造行业差异化壁垒</span>
+</div>
+<span class="text-lg font-headline font-bold text-on-surface mt-2">核心竞争力提升</span>
+</li>
+</ul>
+</div>
+<!-- Segment 3: Social Value -->
+<div class="bg-surface-container-low rounded-xl p-8 hover:bg-surface-container-lowest hover:shadow-[0px_12px_32px_rgba(27,28,28,0.06)] transition-all duration-300 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-tertiary/5 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<span class="material-symbols-outlined text-4xl text-tertiary mb-6 block" data-weight="fill">public</span>
+<h3 class="text-xl font-headline font-semibold text-on-surface mb-4">社会效益</h3>
+<ul class="space-y-6 mt-6 relative z-10">
+<li class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-sm">recycling</span>
+<span class="text-label text-on-surface-variant font-medium">减少茶叶浪费 (年)</span>
+</div>
+<span class="text-3xl font-headline font-bold text-on-surface">1000<span class="text-lg text-on-surface-variant font-medium ml-1">吨</span></span>
+</li>
+<li class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-sm">eco</span>
+<span class="text-label text-on-surface-variant font-medium">降低碳排放</span>
+</div>
+<span class="text-3xl font-headline font-bold text-on-surface">15%</span>
+</li>
+<li class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-tertiary text-sm">hub</span>
+<span class="text-label text-on-surface-variant font-medium">推动产业升级</span>
+</div>
+<span class="text-lg font-headline font-bold text-on-surface mt-2">全面数字化转型</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- ROI Calculator -->
+<section class="mb-24 bg-surface-container-lowest rounded-3xl p-8 md:p-12 shadow-[0px_12px_32px_rgba(27,28,28,0.06)] relative overflow-hidden">
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/2">
+<h2 class="text-2xl font-headline font-bold text-on-surface mb-2">投资回报预测</h2>
+<p class="text-body text-on-surface-variant mb-8">输入您的年均物流规模，预估引入云茗慧链后的成本节约与潜在收益。</p>
+<div class="space-y-6">
+<div>
+<label class="block text-label font-medium text-on-surface-variant mb-2">年均茶叶发货量 (吨/年)</label>
+<div class="relative">
+<input class="w-full bg-surface border-b-2 border-outline-variant/20 border-x-0 border-t-0 focus:ring-0 focus:border-primary text-lg font-body py-2 px-0 transition-colors bg-transparent" type="number" value="100"/>
+<span class="absolute right-0 top-3 text-on-surface-variant font-label">吨</span>
+</div>
+</div>
+<div>
+<label class="block text-label font-medium text-on-surface-variant mb-2">当前平均货损率 (%)</label>
+<div class="relative">
+<input class="w-full bg-surface border-b-2 border-outline-variant/20 border-x-0 border-t-0 focus:ring-0 focus:border-primary text-lg font-body py-2 px-0 transition-colors bg-transparent" type="number" value="8"/>
+<span class="absolute right-0 top-3 text-on-surface-variant font-label">%</span>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<div class="glass-card rounded-2xl p-8 border border-outline-variant/10 relative">
+<div class="absolute top-4 right-4 bg-tertiary-fixed text-on-tertiary-fixed-variant px-3 py-1 rounded-full text-xs font-label font-medium">预估结果</div>
+<div class="mb-8">
+<span class="block text-label text-on-surface-variant mb-1">预计每年节约成本</span>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-headline font-bold text-primary">¥ 320,000</span>
+<span class="text-sm text-on-surface-variant">起</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center border-b border-outline-variant/10 pb-2">
+<span class="text-body text-on-surface-variant">货损减少收益</span>
+<span class="font-headline font-semibold text-on-surface">¥ 180,000</span>
+</div>
+<div class="flex justify-between items-center border-b border-outline-variant/10 pb-2">
+<span class="text-body text-on-surface-variant">效率提升节省</span>
+<span class="font-headline font-semibold text-on-surface">¥ 80,000</span>
+</div>
+<div class="flex justify-between items-center pb-2">
+<span class="text-body text-on-surface-variant">品牌溢价提升 (预估)</span>
+<span class="font-headline font-semibold text-on-surface">¥ 60,000</span>
+</div>
+</div>
+<button class="w-full mt-8 bg-surface-container-low text-primary border border-outline-variant/20 py-3 rounded-lg font-label font-semibold hover:bg-surface transition-colors flex justify-center items-center gap-2">
+                            获取详细评估报告 <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-50 dark:bg-zinc-950 w-full border-t border-zinc-200/20 dark:border-zinc-800/20 tonal-transition via surface-container-low mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 py-16">
+<div>
+<h3 class="font-manrope font-bold text-lg text-zinc-900 dark:text-zinc-100 mb-4">云茗慧链</h3>
+<p class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">© 2024 云茗慧链 AI Tea Logistics. All Rights Reserved.</p>
+</div>
+<div>
+<h4 class="font-inter text-sm font-semibold text-zinc-900 dark:text-zinc-100 mb-4">关于</h4>
+<ul class="space-y-2">
+<li><a class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">隐私政策</a></li>
+<li><a class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">服务条款</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-inter text-sm font-semibold text-zinc-900 dark:text-zinc-100 mb-4">资源</h4>
+<ul class="space-y-2">
+<li><a class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">技术文档</a></li>
+<li><a class="font-inter text-xs leading-relaxed text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">加入我们</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

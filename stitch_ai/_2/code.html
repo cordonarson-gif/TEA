@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>云茗慧链 - 核心技术与解决方案</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "outline-variant": "#bfcaba",
+                        "inverse-primary": "#88d982",
+                        "on-secondary-container": "#003567",
+                        "on-primary-container": "#cbffc2",
+                        "surface-container": "#f0eded",
+                        "on-secondary": "#ffffff",
+                        "background": "#fbf9f8",
+                        "surface": "#fbf9f8",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#005312",
+                        "tertiary-fixed-dim": "#e7bdb1",
+                        "surface-container-high": "#eae8e7",
+                        "surface-container-low": "#f5f3f3",
+                        "primary-fixed-dim": "#88d982",
+                        "secondary-container": "#54a0fe",
+                        "on-secondary-fixed": "#001c3a",
+                        "primary-container": "#2e7d32",
+                        "on-primary-fixed": "#002204",
+                        "on-tertiary-fixed-variant": "#5d4037",
+                        "surface-bright": "#fbf9f8",
+                        "surface-variant": "#e4e2e1",
+                        "inverse-on-surface": "#f2f0f0",
+                        "on-surface-variant": "#40493d",
+                        "primary": "#0d631b",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dcd9d9",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#a5c8ff",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-background": "#1b1c1c",
+                        "inverse-surface": "#303030",
+                        "tertiary-container": "#87665c",
+                        "primary-fixed": "#a3f69c",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#d4e3ff",
+                        "secondary": "#005faf",
+                        "on-tertiary-container": "#ffede9",
+                        "tertiary": "#6d4e45",
+                        "on-surface": "#1b1c1c",
+                        "on-tertiary-fixed": "#2c160e",
+                        "outline": "#707a6c",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#004786",
+                        "surface-tint": "#1b6d24"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: theme('colors.surface'); color: theme('colors.on-surface'); }
+        h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Manrope', sans-serif; }
+        
+        /* Glassmorphism & Patterns */
+        .glass-card {
+            background: rgba(251, 249, 248, 0.2);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .tech-pattern {
+            background-image: radial-gradient(theme('colors.primary') 1px, transparent 1px);
+            background-size: 24px 24px;
+            opacity: 0.03;
+        }
+        .ghost-border {
+            border: 1px solid rgba(191, 202, 186, 0.2);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, theme('colors.primary'), theme('colors.secondary'));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col relative">
+<!-- Ambient Texture -->
+<div class="fixed inset-0 tech-pattern pointer-events-none z-[-1]"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<!-- Logo -->
+<div class="flex items-center gap-2 text-2xl font-bold tracking-tighter text-green-900 dark:text-green-100 font-headline">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="eco">eco</span>
+                云茗慧链
+            </div>
+<!-- Navigation Links (Web) -->
+<div class="hidden md:flex gap-8 font-manrope text-sm font-semibold tracking-wide items-center">
+<a class="text-green-700 dark:text-green-400 font-bold border-b-2 border-green-700 dark:border-green-400 pb-1 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all px-2" href="#">核心技术</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all px-2 py-1" href="#">试点案例</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all px-2 py-1" href="#">业务价值</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all px-2 py-1" href="#">关于我们</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all px-2 py-1" href="#">联系我们</a>
+</div>
+<!-- Actions -->
+<div class="hidden md:flex gap-4 items-center">
+<button class="ghost-border text-on-surface px-4 py-2 rounded-md font-medium text-sm hover:bg-surface-container-low transition-colors">
+                    合作伙伴登录
+                </button>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2 rounded-md font-medium text-sm shadow-[0_4px_14px_rgba(13,99,27,0.39)] hover:scale-95 duration-150 ease-in-out transition-transform">
+                    立即咨询
+                </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<div class="md:hidden flex items-center">
+<button class="text-on-surface p-2">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto w-full">
+<!-- Hero Section -->
+<header class="mb-24 relative z-10">
+<h1 class="font-headline text-display-lg text-on-surface tracking-tight mb-6 max-w-4xl leading-tight">
+                全链路鲜灵度保真<br/>
+<span class="gradient-text">数字茶艺师架构</span>
+</h1>
+<p class="text-title-lg text-on-surface-variant max-w-2xl leading-relaxed mb-8">
+                融合仿生传感、AI决策与模块化智控，重塑茶储运微环境，实现“一茶一策”的精准锁鲜。
+            </p>
+</header>
+<!-- Step 1: Sensing Layer -->
+<section class="mb-32">
+<div class="flex items-center gap-4 mb-12">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center font-headline font-bold text-xl">01</div>
+<h2 class="font-headline text-headline-md text-on-surface">感知层：智鼻嗅探，精准感知</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Text Content -->
+<div class="md:col-span-5 flex flex-col justify-center">
+<h3 class="text-title-lg text-primary mb-4 font-medium">双态仿生传感网络</h3>
+<p class="text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        突破传统温湿度监测局限，首创仿生电子鼻技术，实时捕捉茶多酚氧化率与水分活度，精准度达行业最高标准。
+                    </p>
+<div class="flex flex-col gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-border flex items-start gap-4 hover:bg-surface-container-low transition-colors duration-300">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="sensors">sensors</span>
+<div>
+<h4 class="font-medium text-on-surface mb-1">核心参数精度</h4>
+<p class="text-sm text-on-surface-variant">茶多酚监测误差 <span class="text-secondary font-bold">±0.2%</span><br/>水分含量精度达 <span class="text-secondary font-bold">±0.1%</span></p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-border flex items-start gap-4 hover:bg-surface-container-low transition-colors duration-300">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="router">router</span>
+<div>
+<h4 class="font-medium text-on-surface mb-1">异构组网传输</h4>
+<p class="text-sm text-on-surface-variant">结合 LoRa 远距离与 BT 近场通信，确保微型标签与模块化传感器的全域覆盖无死角。</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Graphic Canvas -->
+<div class="md:col-span-7 bg-surface-container-high rounded-[2rem] p-8 relative overflow-hidden flex items-center justify-center min-h-[400px]">
+<img alt="Sensing network diagram" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay" data-alt="abstract close-up of a high-tech glowing sensor array embedded in organic green tea leaves, macro photography, cyberpunk zen style, soft green lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJBu49hvv505MZ60efNnkErJgMFwFPjkw7SclDzqXo-V41T6TTlYiTTyh_YwLCKcjEPHx32fCFTbsPYgmy-OO7KGjo5E6gZ-hCxcOz6kPsyVzVbBOb7KufIrmnYeQQBYaBDEikKAe2k_Y8ddh7tlvHdWAa6-B4xfm-nfEn3Ntg3z7Gz36qVoP727mlNA0eAFDG9ZtZVQ_MNwxkjU5TOuNru5fWg0IfhDFZ_MehedL9XN-6BmQMVC3UcTbUv37cIlWY2sw55JUxygw"/>
+<!-- Abstract UI Element -->
+<div class="glass-card rounded-2xl p-8 w-full max-w-md relative z-10 ghost-border flex flex-col gap-6 shadow-[0_12px_32px_rgba(27,28,28,0.06)]">
+<div class="flex justify-between items-center border-b border-outline-variant/20 pb-4">
+<span class="text-label-sm font-bold text-on-surface tracking-wider uppercase">Live Telemetry</span>
+<span class="flex items-center gap-2 text-xs text-primary"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span> LoRa Active</span>
+</div>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between text-sm mb-1"><span class="text-on-surface-variant">Polyphenol Oxidation</span><span class="font-mono text-primary">12.4%</span></div>
+<div class="w-full h-2 bg-surface-dim rounded-full overflow-hidden"><div class="h-full bg-primary w-[30%]"></div></div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-1"><span class="text-on-surface-variant">Moisture Content</span><span class="font-mono text-secondary">4.2%</span></div>
+<div class="w-full h-2 bg-surface-dim rounded-full overflow-hidden"><div class="h-full bg-secondary w-[15%]"></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Step 2: Regulation Layer -->
+<section class="mb-32">
+<div class="flex items-center gap-4 mb-12 flex-row-reverse">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center font-headline font-bold text-xl">02</div>
+<h2 class="font-headline text-headline-md text-on-surface">决策层：“一茶一策”智能引擎</h2>
+</div>
+<div class="bg-surface-container-low rounded-[2rem] p-10 lg:p-16 relative">
+<h3 class="text-title-lg text-on-surface mb-8 text-center">AI 驱动的品类定制化休眠曲线</h3>
+<!-- Table / Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+<!-- Green Tea -->
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-border hover:-translate-y-2 transition-transform duration-300">
+<div class="flex items-center justify-between mb-4">
+<h4 class="font-medium text-lg text-primary">绿茶</h4>
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-xs rounded-full font-medium">极致锁鲜</span>
+</div>
+<ul class="space-y-3 text-sm text-on-surface-variant">
+<li class="flex justify-between border-b border-surface-variant pb-2"><span>温度</span> <span class="font-mono">-5~0°C</span></li>
+<li class="flex justify-between border-b border-surface-variant pb-2"><span>湿度</span> <span class="font-mono">&lt;40%</span></li>
+<li class="flex justify-between pb-1"><span>气调</span> <span>高氮低氧</span></li>
+</ul>
+</div>
+<!-- Black Tea -->
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-border hover:-translate-y-2 transition-transform duration-300">
+<div class="flex items-center justify-between mb-4">
+<h4 class="font-medium text-lg text-tertiary">红茶</h4>
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-xs rounded-full font-medium">稳定醇化</span>
+</div>
+<ul class="space-y-3 text-sm text-on-surface-variant">
+<li class="flex justify-between border-b border-surface-variant pb-2"><span>温度</span> <span class="font-mono">10~15°C</span></li>
+<li class="flex justify-between border-b border-surface-variant pb-2"><span>湿度</span> <span class="font-mono">45~55%</span></li>
+<li class="flex justify-between pb-1"><span>气调</span> <span>微氧呼吸</span></li>
+</ul>
+</div>
+<!-- Rock Tea -->
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-border hover:-translate-y-2 transition-transform duration-300">
+<div class="flex items-center justify-between mb-4">
+<h4 class="font-medium text-lg text-on-surface-variant">岩茶</h4>
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-xs rounded-full font-medium">退火陈化</span>
+</div>
+<ul class="space-y-3 text-sm text-on-surface-variant">
+<li class="flex justify-between border-b border-surface-variant pb-2"><span>温度</span> <span class="font-mono">15~20°C</span></li>
+<li class="flex justify-between border-b border-surface-variant pb-2"><span>湿度</span> <span class="font-mono">50~60%</span></li>
+<li class="flex justify-between pb-1"><span>气调</span> <span>自然换气</span></li>
+</ul>
+</div>
+<!-- Pu-erh -->
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-border hover:-translate-y-2 transition-transform duration-300">
+<div class="flex items-center justify-between mb-4">
+<h4 class="font-medium text-lg text-on-surface">普洱</h4>
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-xs rounded-full font-medium">活性转化</span>
+</div>
+<ul class="space-y-3 text-sm text-on-surface-variant">
+<li class="flex justify-between border-b border-surface-variant pb-2"><span>温度</span> <span class="font-mono">20~28°C</span></li>
+<li class="flex justify-between border-b border-surface-variant pb-2"><span>湿度</span> <span class="font-mono">60~75%</span></li>
+<li class="flex justify-between pb-1"><span>气调</span> <span>富氧环境</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-zinc-200/20 dark:border-zinc-800/20 bg-zinc-50 dark:bg-zinc-950 mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 py-16">
+<!-- Brand -->
+<div class="flex flex-col gap-4">
+<span class="font-manrope font-bold text-lg text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="eco">eco</span>云茗慧链
+                </span>
+<p class="font-inter text-xs leading-relaxed text-zinc-500">AI Tea Logistics. 赋能传统茶产业的数字化转型。</p>
+</div>
+<!-- Links -->
+<div class="col-span-1 md:col-span-2 flex gap-12 text-sm">
+<div class="flex flex-col gap-3">
+<span class="font-bold text-zinc-900 dark:text-zinc-100 mb-2">关于</span>
+<a class="text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform" href="#">关于我们</a>
+<a class="text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform" href="#">加入我们</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="font-bold text-zinc-900 dark:text-zinc-100 mb-2">资源</span>
+<a class="text-green-700 dark:text-green-400 underline hover:translate-x-1 transition-transform" href="#">技术文档</a>
+<a class="text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform" href="#">服务条款</a>
+<a class="text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform" href="#">隐私政策</a>
+</div>
+</div>
+<!-- Copyright -->
+<div class="flex items-end justify-end">
+<span class="font-inter text-xs leading-relaxed text-zinc-400">© 2024 云茗慧链 AI Tea Logistics. All Rights Reserved.</span>
+</div>
+</div>
+</footer>
+</body></html>

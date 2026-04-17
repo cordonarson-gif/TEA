@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>云茗慧链 - 试点案例</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#bfcaba",
+                        "inverse-primary": "#88d982",
+                        "on-secondary-container": "#003567",
+                        "on-primary-container": "#cbffc2",
+                        "surface-container": "#f0eded",
+                        "on-secondary": "#ffffff",
+                        "background": "#fbf9f8",
+                        "surface": "#fbf9f8",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#005312",
+                        "tertiary-fixed-dim": "#e7bdb1",
+                        "surface-container-high": "#eae8e7",
+                        "surface-container-low": "#f5f3f3",
+                        "primary-fixed-dim": "#88d982",
+                        "secondary-container": "#54a0fe",
+                        "on-secondary-fixed": "#001c3a",
+                        "primary-container": "#2e7d32",
+                        "on-primary-fixed": "#002204",
+                        "on-tertiary-fixed-variant": "#5d4037",
+                        "surface-bright": "#fbf9f8",
+                        "surface-variant": "#e4e2e1",
+                        "inverse-on-surface": "#f2f0f0",
+                        "on-surface-variant": "#40493d",
+                        "primary": "#0d631b",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dcd9d9",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#a5c8ff",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-background": "#1b1c1c",
+                        "inverse-surface": "#303030",
+                        "tertiary-container": "#87665c",
+                        "primary-fixed": "#a3f69c",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#d4e3ff",
+                        "secondary": "#005faf",
+                        "on-tertiary-container": "#ffede9",
+                        "tertiary": "#6d4e45",
+                        "on-surface": "#1b1c1c",
+                        "on-tertiary-fixed": "#2c160e",
+                        "outline": "#707a6c",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#004786",
+                        "surface-tint": "#1b6d24"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Manrope', sans-serif; }
+        .glass-card { background: rgba(251, 249, 248, 0.8); backdrop-filter: blur(24px); border: 1px solid rgba(191, 202, 186, 0.2); }
+        .ambient-shadow { box-shadow: 0px 12px 32px rgba(27, 28, 28, 0.06); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col relative overflow-x-hidden bg-background text-on-background">
+<!-- Subtle Texture Overlay -->
+<div class="fixed inset-0 pointer-events-none z-[-1] opacity-[0.02]" style="background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E');"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm dark:shadow-none transition-all no-border background-color-shift">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<!-- Brand -->
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="text-2xl font-bold tracking-tighter text-green-900 dark:text-green-100 font-headline">云茗慧链</span>
+</div>
+<!-- Links (Web) -->
+<div class="hidden md:flex items-center space-x-8 font-manrope text-sm font-semibold tracking-wide">
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all px-3 py-2" href="#">核心技术</a>
+<a class="text-green-700 dark:text-green-400 font-bold border-b-2 border-green-700 dark:border-green-400 pb-1 px-3 py-2 Active: scale-95 duration-150 ease-in-out" href="#">试点案例</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all px-3 py-2" href="#">业务价值</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all px-3 py-2" href="#">关于我们</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-green-800 dark:hover:text-green-200 transition-colors hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-md transition-all px-3 py-2" href="#">联系我们</a>
+</div>
+<!-- Actions -->
+<div class="hidden md:flex items-center space-x-4">
+<button class="text-sm font-semibold text-primary hover:text-primary-container transition-colors">合作伙伴登录</button>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-5 py-2.5 rounded-md text-sm font-semibold hover:shadow-lg transition-all ambient-shadow">立即咨询</button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-28 pb-24">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 mb-24 relative">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/2 z-10">
+<span class="inline-block py-1 px-3 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-medium tracking-wider mb-6 font-label">PILOT DEPLOYMENTS</span>
+<h1 class="text-[3.5rem] leading-tight font-bold font-headline text-on-surface mb-6">
+                        数字赋能 <br/>
+<span class="text-primary">茶香九州</span>
+</h1>
+<p class="text-[1.375rem] font-medium font-body text-on-surface-variant mb-8 max-w-lg leading-relaxed">
+                        探索云茗慧链如何在全国各大名茶产区落地生根，通过AI与区块链技术重塑茶叶供应链，实现降本增效与品质溯源。
+                    </p>
+</div>
+<div class="w-full md:w-1/2 relative h-[500px] rounded-xl overflow-hidden bg-surface-container-low flex items-center justify-center border border-outline-variant/20">
+<!-- Interactive Map Placeholder -->
+<img alt="Map of China showing tea regions" class="w-full h-full object-cover opacity-80 mix-blend-luminosity" data-alt="Stylized topographic map of China highlighting major tea producing regions like Wuyishan, Hangzhou, and Kunming with glowing tech nodes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVbEcGTdAqC4NtTdZTLJyqIFrWIof8GhwQ2c1Vlc6UoGpg92xtI_fDiYVxvBlsiPDbSuQ0TNeVnWwGwz4jOrFDOB_fjh8yxO-E31y58Rf7lXE1PWDC9tR_FF95jddSBz3BdFBXXMB6TeQyr1jK2cONL-hB3ANbk_X7146LvgSsehsTSXvqjigYM9kliTwqpQNPgb9r98z5zbwC8bD8P70CPvbAyuzZgsGyiGMFaztJtsDWJNU5uZOcp9anOxW5HTnVtWie7_H-L-c"/>
+<!-- Map Markers -->
+<div class="absolute top-[40%] left-[60%] flex flex-col items-center group cursor-pointer">
+<div class="w-4 h-4 rounded-full bg-primary animate-pulse shadow-[0_0_15px_rgba(13,99,27,0.8)] border-2 border-surface-container-lowest"></div>
+<span class="mt-2 text-xs font-bold text-on-surface-variant bg-surface/90 px-2 py-1 rounded-md backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">武夷山 (岩茶)</span>
+</div>
+<div class="absolute top-[35%] left-[75%] flex flex-col items-center group cursor-pointer">
+<div class="w-4 h-4 rounded-full bg-secondary animate-pulse shadow-[0_0_15px_rgba(0,95,175,0.8)] border-2 border-surface-container-lowest"></div>
+<span class="mt-2 text-xs font-bold text-on-surface-variant bg-surface/90 px-2 py-1 rounded-md backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">杭州 (绿茶)</span>
+</div>
+<div class="absolute top-[60%] left-[45%] flex flex-col items-center group cursor-pointer">
+<div class="w-4 h-4 rounded-full bg-tertiary animate-pulse shadow-[0_0_15px_rgba(109,78,69,0.8)] border-2 border-surface-container-lowest"></div>
+<span class="mt-2 text-xs font-bold text-on-surface-variant bg-surface/90 px-2 py-1 rounded-md backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">昆明 (普洱)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Navigation Tabs for Tea Types -->
+<section class="max-w-7xl mx-auto px-8 mb-16">
+<div class="flex space-x-12 border-b border-surface-variant pb-4 overflow-x-auto no-scrollbar">
+<button class="text-xl font-headline font-semibold text-primary border-b-4 border-primary pb-2 whitespace-nowrap">绿茶 (Green Tea)</button>
+<button class="text-xl font-headline font-medium text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">红茶 (Black Tea)</button>
+<button class="text-xl font-headline font-medium text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">岩茶 (Rock Tea)</button>
+<button class="text-xl font-headline font-medium text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">普洱 (Pu-erh)</button>
+</div>
+</section>
+<!-- Case Study Bento Grid -->
+<section class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Main Case Overview -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-10 ambient-shadow relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl -mr-20 -mt-20 transition-transform group-hover:scale-110"></div>
+<div class="flex items-center gap-4 mb-8">
+<img alt="Enterprise Logo" class="w-16 h-16 rounded-full object-cover border border-outline-variant/30" data-alt="Minimalist abstract logo of a tea leaf in green and white on a light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVodUOSQ41PJ-9MRvj8st_xt3U0nCp3-nej7pFstKUwA1PyH7VQQTQ03Ji1198YSVdFTeSM8BnVv_rfmsy6Jd1T6Tw4NKVojMpkhQ41N_yv-YfO9ANQurfwBRtYRDxq9oyGw21kU798zf6uT5b_RAymSqY3w36JEKLMlHe-kpuZUwda8luttEzxeBE92-tz9_fgjQKpcL-r5McurX_5kF4YR9Ey1l73CIUhxdetMEp-HhT1Cm7qG8E9LHKzgIZxhEkzyEAJLDXXlk"/>
+<div>
+<h3 class="text-2xl font-headline font-bold text-on-surface">龙井问茶集团</h3>
+<p class="text-sm text-on-surface-variant font-label">浙江杭州 | 绿茶核心产区</p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-12 mt-8">
+<div>
+<h4 class="flex items-center gap-2 text-tertiary font-bold mb-4">
+<span class="material-symbols-outlined text-lg">warning</span> 痛点分析
+                            </h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li class="flex items-start gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mt-1.5 flex-shrink-0"></span>
+<span>春茶采摘期短，物流调度依赖人工经验，易导致鲜叶积压变质。</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mt-1.5 flex-shrink-0"></span>
+<span>高端茶防伪成本高，消费者对产地溯源存疑。</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="flex items-center gap-2 text-secondary font-bold mb-4">
+<span class="material-symbols-outlined text-lg">architecture</span> 解决方案
+                            </h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li class="flex items-start gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mt-1.5 flex-shrink-0"></span>
+<span>部署 <strong>AI智能调度模块</strong>，根据气象数据与采摘量动态规划冷链运输路线。</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mt-1.5 flex-shrink-0"></span>
+<span>接入 <strong>区块链溯源节点</strong>，实现从茶园到茶杯的全链路数据上链。</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Quantified Results -->
+<div class="md:col-span-4 flex flex-col gap-8">
+<!-- Result Card 1 -->
+<div class="bg-primary/5 rounded-xl p-8 border border-primary/10 flex flex-col justify-center">
+<span class="text-sm font-label text-primary mb-2">鲜叶损耗率下降</span>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-headline font-bold text-primary">34</span>
+<span class="text-xl font-bold text-primary">%</span>
+</div>
+<div class="mt-4 h-1 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[66%]"></div>
+</div>
+</div>
+<!-- Result Card 2 -->
+<div class="bg-secondary/5 rounded-xl p-8 border border-secondary/10 flex flex-col justify-center">
+<span class="text-sm font-label text-secondary mb-2">物流成本缩减</span>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-headline font-bold text-secondary">21</span>
+<span class="text-xl font-bold text-secondary">%</span>
+</div>
+<div class="mt-4 h-1 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[79%]"></div>
+</div>
+</div>
+</div>
+<!-- Testimonial -->
+<div class="md:col-span-12 mt-4 bg-surface-container-low rounded-xl p-10 relative">
+<span class="material-symbols-outlined absolute top-8 left-8 text-6xl text-outline-variant/20 select-none">format_quote</span>
+<div class="relative z-10 pl-12 max-w-4xl">
+<p class="text-xl font-medium leading-relaxed text-on-surface-variant mb-6 italic">
+                            "引入云茗慧链系统后，我们今年明前茶的物流流转效率提升了前所未有的高度。更重要的是，消费者扫描包装上的溯源码，就能看到清晰不可篡改的流通信息，品牌信任度显著上升。"
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant font-bold">李</div>
+<div>
+<h5 class="font-bold text-on-surface">李建国</h5>
+<p class="text-xs text-on-surface-variant">龙井问茶集团 供应链总监</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-zinc-200/20 dark:border-zinc-800/20 bg-zinc-50 dark:bg-zinc-950 tonal-transition via surface-container-low flat">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 py-16">
+<!-- Brand Column -->
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-2xl">eco</span>
+<span class="font-manrope font-bold text-lg text-zinc-900 dark:text-zinc-100">云茗慧链</span>
+</div>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm mb-6 max-w-xs font-inter text-xs leading-relaxed">
+                    AI驱动的新一代茶叶供应链协同网络，融合古老茶文化与前沿数字科技。
+                </p>
+<p class="text-green-900 dark:text-green-500 font-inter text-xs leading-relaxed">
+                    © 2024 云茗慧链 AI Tea Logistics. All Rights Reserved.
+                </p>
+</div>
+<!-- Links Column 1 -->
+<div>
+<h4 class="font-bold text-zinc-900 dark:text-zinc-100 mb-4 text-sm">平台</h4>
+<ul class="space-y-3 font-inter text-xs leading-relaxed">
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">核心技术</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">业务价值</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">加入我们</a></li>
+</ul>
+</div>
+<!-- Links Column 2 -->
+<div>
+<h4 class="font-bold text-zinc-900 dark:text-zinc-100 mb-4 text-sm">支持</h4>
+<ul class="space-y-3 font-inter text-xs leading-relaxed">
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">隐私政策</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">服务条款</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 hover:translate-x-1 transition-transform inline-block" href="#">技术文档</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>
